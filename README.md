@@ -12,4 +12,4 @@
 Python · TypeScript · React · Rust · Kotlin · PostgreSQL · Docker · Cloudflare Workers · VMware vSphere
 
 ### 배포 중
-- **dir** 최신 버전 v0.1.4 → [내려받기](https://github.com/gon1116/dir-releases/releases/latest)
+- **dir** [![최신 버전](https://img.shields.io/github/v/release/gon1116/dir-releases?label=%EC%B5%9C%EC%8B%A0)](https://github.com/gon1116/dir-releases/releases/latest) → [내려받기](https://github.com/gon1116/dir-releases/releases/latest)
